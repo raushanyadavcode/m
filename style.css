@@ -1,0 +1,19 @@
+body {
+  background-image: url(animated\ boy.webp);
+  background-size: cover;
+  
+
+  /*background-color:rgb(180, 100, 190);*/
+  color: #ffffff;
+}
+
+.app-title {
+  color: #ffffff;
+  margin-top: 2rem;
+}
+h1{
+    text-align: center;
+    color: rgb(248, 3, 3);
+    font-size:x-large;
+    font-family:  Lucida handwriting Verdana, Geneva, Tahoma, sans-serif;
+}

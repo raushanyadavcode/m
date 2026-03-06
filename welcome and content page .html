@@ -1,0 +1,121 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hikari prime</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Orbitron', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background: linear-gradient(to top, #020111, #0a0f3d);
+      overflow: hidden;
+      color: #fff;
+    }
+    a{
+        color: #fff;
+    }
+
+    /* Stars */
+    body::before {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: url("https://i.imgur.com/7b1rZ2L.png");
+      opacity: 0.4;
+      animation: stars 60s linear infinite;
+    }
+
+    @keyframes stars {
+      from { background-position: 0 0; }
+      to { background-position: 1000px 1000px; }
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 4rem;
+      color: #00ffff;
+      text-shadow: 0 0 20px #00ffff, 0 0 40px #ff00ff;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #00ffff; }
+      to { text-shadow: 0 0 30px #ff00ff; }
+    }
+
+    p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      color: #c8d6ff;
+    }
+
+    button {
+      margin-top: 40px;
+      padding: 15px 40px;
+      font-size: 1.1rem;
+      background: transparent;
+      border: 2px solid #00ffff;
+      color: #00ffff;
+      cursor: pointer;
+      border-radius: 30px;
+      transition: 0.3s;
+      box-shadow: 0 0 15px #00ffff;
+    }
+
+    button:hover {
+      background: #00ffff;
+      color: #000;
+      box-shadow: 0 0 30px #00ffff;
+    }
+
+    /* City silhouette */
+    .city {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 200px;
+      background: url("https://i.imgur.com/2Z8YQZP.png") repeat-x;
+      animation: moveCity 30s linear infinite;
+    }
+
+    @keyframes moveCity {
+      from { background-position: 0 0; }
+      to { background-position: -2000px 0; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>HIKARI-PRIME</h1>
+    <p>Welcome to the Anime Future • Year 2145</p>
+<a href="hikari prime.HTML">Explore the Future city in present</a>
+  <script>
+    function enterCity() {
+      alert("Welcome to hIKARI-PRIME City 🌸");
+    }
+  </script>
+
+</body>
+</html>
